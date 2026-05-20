@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12·3 비상계엄 사전 모의 및 실행 인터랙티브 상황판</title>
+  <meta name="description" content="2024년 12월 3일 비상계엄 사태의 사전 공모 모의부터 실제 실행, 국회 통과 및 해제 수습까지의 과정을 12개 주체별 평행 타임라인과 관계망으로 분석하는 인터랙티브 대시보드입니다.">
+  <meta name="author" content="Antigravity">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="dashboard-container">
+    
+    <!-- 1. Header & Live Status Board -->
+    <header>
+      <div class="header-main">
+        <div class="title-area">
+          <h1>
+            <span style="color: var(--accent-red)">⚡</span>
+            12·3 내란 사건: 비상계엄 모의·집행 상황판
+          </h1>
+          <p>The Decisive Moments: Interactive Martial Law Parallel Timeline & Actor Network</p>
+        </div>
+        <div class="status-badge" id="operational-alert">
+          <span class="pulse-dot"></span>
+          CRITICAL: 계엄 집행 전말 규명 중
+        </div>
+      </div>
+      
+      <!-- Key Statistics Dashboard (KPI) -->
+      <div class="kpi-container">
+        <div class="kpi-card">
+          <div class="kpi-icon" style="color: var(--accent-red)">⚖️</div>
+          <div class="kpi-info">
+            <h4>총 기록 사건</h4>
+            <p id="kpi-total-events">-건</p>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon" style="color: var(--accent-orange)">🥩</div>
+          <div class="kpi-info">
+            <h4>사전 모의 회동</h4>
+            <p id="kpi-conspiracy">-회</p>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon" style="color: var(--accent-purple)">👑</div>
+          <div class="kpi-info">
+            <h4>최다 공조 연루</h4>
+            <p id="kpi-top-actor">-</p>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon" style="color: var(--accent-blue)">⏳</div>
+          <div class="kpi-info">
+            <h4>총 전개 기간</h4>
+            <p id="kpi-duration">-</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. Controls & Filters Panel -->
+    <section class="filter-panel" aria-label="필터 컨트롤 패널">
+      <div class="filter-section">
+        <div class="filter-label">
+          <span>🕒 국면별 시간 필터 (Time Phase)</span>
+          <span style="font-size: 0.75rem; color: var(--text-muted);">*특정 국면만 거시/미시적으로 모아봅니다.</span>
+        </div>
+        <div class="filter-options" id="phase-filters">
+          <!-- Phase Badges dynamically rendered by app.js -->
+        </div>
+      </div>
+      
+      <div class="filter-section">
+        <div class="filter-label">
+          <span>👥 주체별 소속 필터 (Actor Filter)</span>
+          <span style="font-size: 0.75rem; color: var(--text-muted);">*특정 인물이나 소속기관이 연루된 노드만 필터링합니다.</span>
+        </div>
+        <div class="filter-options" id="actor-filters">
+          <!-- Actor Badges dynamically rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Navigation View Switcher (Tabs) -->
+    <nav class="tabs-control" aria-label="화면 전환 탭">
+      <button class="tab-btn active" data-tab="swimlane">
+        🗺️ 평행 작전도 (Swimlane View)
+      </button>
+      <button class="tab-btn" data-tab="feed">
+        📖 전체 타임라인 피드 (Feed View)
+      </button>
+      <button class="tab-btn" data-tab="network">
+        🔍 모의 관계 분석실 (Relationship Network)
+      </button>
+    </nav>
+
+    <!-- 4. Main Interactive Visualization Contents Area -->
+    <main>
+      <!-- TAB 1: Swimlane View -->
+      <section class="tab-content swimlane-view" id="swimlane-tab-content" style="display: block;">
+        <!-- Dynamically rendered -->
+      </section>
+
+      <!-- TAB 2: Classic Feed View -->
+      <section class="tab-content feed-view" id="feed-tab-content" style="display: none;">
+        <!-- Dynamically rendered -->
+      </section>
+
+      <!-- TAB 3: Network Relationship Analysis -->
+      <section class="tab-content network-view" id="network-tab-content" style="display: none;">
+        <!-- Dynamically rendered -->
+      </section>
+    </main>
+
+  </div>
+
+  <!-- 5. Side Slide-out Detail Drawer -->
+  <aside class="detail-drawer" id="detail-drawer" aria-label="사건 상세 정보 패널">
+    <button class="drawer-close" id="drawer-close">&times;</button>
+    <!-- Detailed information dynamically injected by app.js -->
+  </aside>
+
+  <!-- Script Files Load Order -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
